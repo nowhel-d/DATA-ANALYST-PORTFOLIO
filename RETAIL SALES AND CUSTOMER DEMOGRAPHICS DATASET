@@ -5,3 +5,20 @@ Live Dashboard:
 Dataset: Retail Sales & Demographics Dataset
 
 Screenshots
+
+1. The Business Problem
+A retail store makes sales, but they don't know who buys, when they buy, and which customer group brings in the most money.
+The management wants to know:
+- Which products sell pass?
+- Which customer group spends the most?
+- Which days/months are the peak period?
+
+2. The Questions I answered
+- Which product category generates the highest revenue and profit?
+- Which customer group spends the most and purchase most often?
+- When are the peak sales period? .... weekday vs weekend, and which month?
+
+3. What I did in Power Query (Cleaning)
+- I fixed the date formats and created a proper date column for time specific analysis.
+   What I did in Excel (Cleaning)
+- I created a new column; Age Groups using the conditional IFS statement to satisfy all the age criterias
