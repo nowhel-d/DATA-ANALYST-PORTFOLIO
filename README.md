@@ -25,7 +25,7 @@ I help businesses understand their sales, customers and profit with clean and si
 
     ### Let's Connect
     - Email: noelajawuihe@gmail.com
-    - Portfolio:
+    - Portfolio: https://bit.ly/3WqgK9R
 
       > I don't just make charts. I answer business questions.
   
