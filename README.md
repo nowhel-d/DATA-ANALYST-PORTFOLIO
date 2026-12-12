@@ -21,8 +21,7 @@ I help businesses understand their sales, customers and profit with clean and si
   - I advised that management should run bundle promos to target their most productive day.
   - I advised that management create loyalty offers for customers in the FIFTIES age group.
   - I advised that management push the slow moving product categories with discounts, to clear stock.
-  - View Project -> https://bit.ly/3Y6Nkhv
-
+  - View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_RETAIL_SALES_AND_CUSTOMER_DEMOGRAPHICS
     ### Let's Connect
     - Email: noelajawuihe@gmail.com
     - Portfolio: https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_DATA_ANALYST_PORTFOLIO
