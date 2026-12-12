@@ -3,7 +3,7 @@
 Hi, I'm Ajawuihe Noel Chiemezue.
 
 A Data Analyst based in Lagos, Nigeria.
-I help businesses understand their sales, customers and profit with clean, simple dashboards.
+I help businesses understand their sales, customers and profit with clean and simple dashboards.
 
   **WHAT I USE** 
 - **Power BI**: Dashboards, Data Cleaning, DAX, Data Modeling.
