@@ -1,4 +1,4 @@
-# AJAWUIHE NOEL CHIEMEZUE DATA-ANALYST-PORTFOLIO
+# AJAWUIHE NOEL CHIEMEZUE DATA ANALYST PORTFOLIO
 
 Hi, I'm Ajawuihe Noel Chiemezue.
 
@@ -21,5 +21,11 @@ I help businesses understand their sales, customers and profit with clean and si
   - I advised that management should run bundle promos to target their most productive day.
   - I advised that management create loyalty offers for customers in the FIFTIES age group.
   - I advised that management push the slow moving product categories with discounts, to clear stock.
-  - View Project -> 
+  - View Project ->
+
+    ### Let's Connect
+    - Email: noelajawuihe@gmail.com
+    - Portfolio:
+
+      > I don't just make charts. I answer business questions.
   
