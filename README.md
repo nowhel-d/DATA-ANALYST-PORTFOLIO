@@ -19,8 +19,7 @@ I help businesses understand their sales, customers and profit with clean, simpl
   - I identified the customer groups that spends the most and purchase most often.
   - I identified the peak sales period on weekdays and weekend, and which month.
   - I advised that management should run bundle promos to target their most productive day.
-I advised that management 
-   - create loyalty offers for customers in their FIFTIES.
-   - Push the slow moving category with Thursday discount to clear stock.
+  - I advised that management create loyalty offers for customers in the FIFTIES age group.
+  - I advised that management push the slow moving product categories with discounts, to clear stock.
   - View Project -> 
   
