@@ -11,7 +11,7 @@ I help businesses understand their sales, customers and profit with clean and si
 - **SQL**: To query databases.
 
   **MY PROJECTS**
-  **1. A Retail Sales & Customer Demographics;**
+  **1. A Retail Sales & Customer Demographics Dat;**
   I analyzed a 1000 retail transactions dataset; to find out who buys, when they buy and what they buy and what drives revenue.
   - I built age group and gender breakdown.
   - I identified the product category that generates the highest revenue.
@@ -22,8 +22,8 @@ I help businesses understand their sales, customers and profit with clean and si
   - I advised that management push the slow moving product categories with discounts, to clear stock.
   - View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_RETAIL_SALES_AND_CUSTOMER_DEMOGRAPHICS
 
-  **2. A Retail Sales & Customer Demographics;**
-  I analyzed a 1000 retail transactions dataset; to find out who buys, when they buy and what they buy and what drives revenue.
+  **2. Sales & Customer Demographics;**
+  I analyzed a 2000 plus purchase sales dataset for a company under the year 2025 in review; to find out the performance of the company's sales reps via the products they sold and the available sales means/channels that the company makes use of.
   - I built age group and gender breakdown.
   - I identified the product category that generates the highest revenue.
   - I identified the customer groups that spends the most and purchase most often.
