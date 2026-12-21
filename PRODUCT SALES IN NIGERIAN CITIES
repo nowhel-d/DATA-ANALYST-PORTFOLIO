@@ -1,0 +1,41 @@
+Tool: Power BI | Data Cleaning: Power Query,Excel | Analysis: DAX
+
+Live Dashboard:
+
+Dataset: Product Sales in Nigerian Cities Dataset
+
+Screenshots
+
+1. The Business Problem
+A company in Nigeria has sales reps that sell products across different regions, through differerent channels, but they don't know which sales rep performs well and doesn't.
+The management wants to know:
+- Which products and category sells more and generates the highest revenue ? (i.e their most profitable product)
+- The most performing Sales Rep.
+- The most performing City, in terms of both revenue and COGS.
+- Which days/months are the peak period?
+
+2. The Questions I answered;
+- The products and category that sells more and generates the highest revenue.  
+- The highest and lowest performing Sales Rep.
+- The best performing City, in terms of both revenue and COGS.
+- Which days/months are the peak period?
+
+3. What I did in Power Query (Cleaning)
+- I fixed the date formats and created a proper date column for time specific analysis.
+- I properly checked that the data types were correct for each column.
+- I ensured that there wasn't any empty cell(s).
+   What I did in Excel (Cleaning)
+- I created new calculated columns; Revenue, COGS and Profit respectively. 
+
+4. My Findings 
+   Finding 1: The most profitable product is Laptop A13.
+   Finding 2: Electronics is the best selling product category as compared to other categories.
+   Finding 3: Blender B10 is the least profitable product, while Home Appliances category is the least proftable category.
+   Finding 4: Peter is the sales rep whose performance generated the highest share of the total revenue compared to his other sales rep colleagues, but there were certain selections that he wsn't a top at.
+   Finding 5: Lagos is the city that rakes in the highest revenue overall
+   Finding 6: May is the worst performing month, the reason behind that is because from the dataset given to work with, the only day that was recorded in May was on the first; which indirectly means that this analysis would be for the first quarter of the year, in which case; January is the closest to that. 
+  
+5. My 3 Recommendations
+   - Management should run weekend bundle promos to target the most productive day which is on a saturday and it's on a weekend.
+   - Create loyalty offer for customers in the FIFTIES age group.
+   - Push the slow moving category with Thursday discount to clear stock.
