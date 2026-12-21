@@ -11,7 +11,6 @@ I help businesses understand their sales, customers and profit with clean and si
 - **SQL**: To query databases.
 
   **MY PROJECTS**
-
 **1. A Retail Sales & Customer Demographics;**
   I analyzed a 1000 retail transactions dataset; to find out who buys, when they buy and what they buy and what drives revenue.
   - I built age group and gender breakdown.
