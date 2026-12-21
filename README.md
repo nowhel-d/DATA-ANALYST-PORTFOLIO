@@ -23,6 +23,15 @@ I help businesses understand their sales, customers and profit with clean and si
   - View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_RETAIL_SALES_AND_CUSTOMER_DEMOGRAPHICS
 
 **2. A Retail Sales & Customer Demographics;**
+I analyzed a 1000 retail transactions dataset; to find out who buys, when they buy and what they buy and what drives revenue.
+  - I built age group and gender breakdown.
+  - I identified the product category that generates the highest revenue.
+  - I identified the customer groups that spends the most and purchase most often.
+  - I identified the peak sales period on weekdays and weekend, and which month.
+  - I advised that management should run bundle promos to target their most productive day.
+  - I advised that management create loyalty offers for customers in the FIFTIES age group.
+  - I advised that management push the slow moving product categories with discounts, to clear stock.
+  - View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_RETAIL_SALES_AND_CUSTOMER_DEMOGRAPHICS
   - 
 
 
