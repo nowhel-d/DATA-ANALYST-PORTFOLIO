@@ -11,7 +11,7 @@ I help businesses understand their sales, customers and profit with clean and si
 - **SQL**: To query databases.
 
   **MY PROJECTS**
-  **1. A Retail Sales & Customer Demographics Dat;**
+  **1. A Retail Sales & Customer Demographics Dashboard;**
   I analyzed a 1000 retail transactions dataset; to find out who buys, when they buy and what they buy and what drives revenue.
   - I built age group and gender breakdown.
   - I identified the product category that generates the highest revenue.
@@ -22,12 +22,12 @@ I help businesses understand their sales, customers and profit with clean and si
   - I advised that management push the slow moving product categories with discounts, to clear stock.
   - View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_RETAIL_SALES_AND_CUSTOMER_DEMOGRAPHICS
 
-  **2. Sales & Customer Demographics;**
-  I analyzed a 2000 plus sales dataset for a company in their first quarter under the year 2025 in review, to find out the performance of the company's sales reps via the products they sold and the revenue they generated through the available sales means/channels that the company makes use of.
-- I identified the products and category that sells more and generates the highest revenue and vice versa.  
-- I identified who the best performing Sales Rep for the first quarter was.
-- I identified the best performing City, in terms of both revenue and COGS.
-- I identified the peak month(s).
+  **2. Product Sales in Nigerian Cities Dashboard**
+    I analyzed a 2000 plus sales dataset for a company in their first quarter under the year 2025 in review, to find out the performance of the company's sales reps via the products they sold and the revenue they generated through the available sales means/channels that the company makes use of.
+  - I identified the products and category that sells more and generates the highest revenue and vice versa.  
+  - I identified who the best performing Sales Rep for the first quarter was.
+  - I identified the best performing City, in terms of both revenue and COGS.
+  - I identified the peak month(s).
   - View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_RETAIL_SALES_AND_CUSTOMER_DEMOGRAPHICS
   
 
