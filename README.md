@@ -24,15 +24,12 @@ I help businesses understand their sales, customers and profit with clean and si
 
   **2. Sales & Customer Demographics;**
   I analyzed a 2000 plus sales dataset for a company in their first quarter under the year 2025 in review, to find out the performance of the company's sales reps via the products they sold and the revenue they generated through the available sales means/channels that the company makes use of.
-  - I built age group and gender breakdown.
-  - I identified the product category that generates the highest revenue.
-  - I identified the customer groups that spends the most and purchase most often.
-  - I identified the peak sales period on weekdays and weekend, and which month.
-  - I advised that management should run bundle promos to target their most productive day.
-  - I advised that management create loyalty offers for customers in the FIFTIES age group.
-  - I advised that management push the slow moving product categories with discounts, to clear stock.
+- I identified the products and category that sells more and generates the highest revenue and vice versa.  
+- I identified who the best performing Sales Rep for the first quarter was.
+- I identified the best performing City, in terms of both revenue and COGS.
+- I identified the peak month(s).
   - View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_RETAIL_SALES_AND_CUSTOMER_DEMOGRAPHICS
-  - 
+  
 
 
     ### Let's Connect
