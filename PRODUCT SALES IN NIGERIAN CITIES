@@ -9,7 +9,7 @@ Screenshots
 1. The Business Problem
 A company in Nigeria has sales reps that sell products across different regions, through differerent channels, but they don't know which sales rep performs well and doesn't.
 The management wants to know:
-- Which products and category sells more and generates the highest revenue ? (i.e their most profitable product)
+- Which products and category sells more and generates the highest revenue? (i.e their most profitable product).
 - The most performing Sales Rep.
 - The most performing City, in terms of both revenue and COGS.
 - Which days/months are the peak period?
@@ -29,7 +29,7 @@ The management wants to know:
 
 4. My Findings 
    Finding 1: The most profitable product is Laptop A13.
-   Finding 2: Electronics is the best selling product category as compared to other categories.
+   Finding 2: Electronics is the best selling category as compared to other categories.
    Finding 3: Blender B10 is the least profitable product, while Home Appliances category is the least proftable category.
    Finding 4: Peter is the sales rep whose performance generated the highest share of the total revenue compared to his other sales rep colleagues, but there were certain selections that he wsn't a top at.
    Finding 5: Lagos is the city that rakes in the highest revenue overall
