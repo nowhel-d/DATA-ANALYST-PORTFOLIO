@@ -1,0 +1,47 @@
+Tool: Power BI | Data Cleaning: Power Query,Excel | Analysis: DAX
+
+Dashboard and Screenshots:  
+
+Dataset: Car Insurance Dataset
+
+1. The Business Problem
+An insurance firm has information regarding their customers with their car insurance details which they'd need insights on to make informed decisions going forward.
+The questions that the management asked goes thus:  
+-	What is the distribution of car usage based on gender and the presence of kids driving?
+This question can help identify patterns in car usage among different demographics, such as whether certain genders or households with kids driving use cars more frequently.
+-	Which car makes and models are most frequently involved in insurance claims, and what is the average claim amount for each?
+By analyzing the frequency of insurance claims by car make and model, businesses can identify potential safety or reliability issues. Additionally, understanding the average claim amount can provide insights into the financial impact of different types of claims.
+-	Is there a correlation between education level and claim frequency or claim amount?
+Exploring whether there is a relationship between education level and insurance claims can help businesses understand potential risk factors associated with different demographics.
+-	How does car color correlate with claim frequency and claim amount?
+Analyzing insurance claims by car color can reveal whether certain colors are more prone to accidents or theft, potentially influencing insurance premiums or marketing strategies.
+-	What is the average claim amount across different coverage zones?
+Businesses can assess regional differences in insurance claim amounts to determine whether certain areas have higher risk levels or require adjustments to coverage policies.
+-	How does household income relate to claim frequency and claim amount?
+Examining the impact of household income on insurance claims can provide insights into the financial behavior of different income groups and help tailor insurance offerings accordingly.
+
+2. The Questions I answered
+-	I answered the question regarding the distribution of car usage based on gender and the presence of kids driving.
+-	The car makes and models that are most frequently involved in insurance claims, and what the average claim amount for each is. 
+-	If there is a correlation between education level and claim frequency or claim amount.
+-	If the car color correlates with claim frequency and claim amount.
+-	What the average claim amount across different coverage zones is. 
+-	If the household income relates to claim frequency and claim amount.
+
+3. What I did in Power Query (Cleaning)
+- I converted the data type on the car_model column to text.
+- I also converted the data type on the kids_driving column to whole number.
+- I created a household_income_group column from the household_income column using a nested IF statement to solve the last business question posed.
+
+4. My Findings 
+   Finding 1: Taking the gender demographics into consideration, from the dashboard I deduced that cars used for "Private" reasons where more than those used for "Commercial" reasons, with females being registered more with the presence of kids driving.
+   Finding 2: I listed out the car makes and car models that are most frequently involved in insurance claims with their average claim mount.
+   Finding 3: There appears to be a correlation between the claim frequency and claim amount in respect to the education level.  
+   Finding 4: There appears to not be a correlation between the claim frequency and claim amount in respect to the car color. 
+   Finding 5: The average claim amount across different coverage zones is roughly around thesame benchmark being 50K, with Urban being the covrage zone with the highest AVERAGE claim amount at 50.38K, followed by Suburban which is at 50.12K. Rural is the coverage zone with the least average claim amount amount at 49.78K.
+   Finding 6: The claim frequency and claim amount do not relate completely in respect to their household income groups except for the last two groups in rank, which are the "WITHIN 200k" and "WITHIN 50k" groups.
+  
+5. My 3 Recommendations
+   - Management should run weekend bundle promos to target the most productive day which is on a saturday and it's on a weekend.
+   - Create loyalty offer for customers in the FIFTIES age group.
+   - Push the slow moving category with Thursday discount to clear stock.
