@@ -21,7 +21,7 @@ Businesses can assess regional differences in insurance claim amounts to determi
 Examining the impact of household income on insurance claims can provide insights into the financial behavior of different income groups and help tailor insurance offerings accordingly.
 
 2. The Questions I answered
--	I answered the question regarding the distribution of car usage based on gender and the presence of kids driving.
+-	I answered the question on the distribution of car usage based on gender and the presence of kids driving.
 -	The car makes and models that are most frequently involved in insurance claims, and what the average claim amount for each is. 
 -	If there is a correlation between education level and claim frequency or claim amount.
 -	If the car color correlates with claim frequency and claim amount.
@@ -32,6 +32,7 @@ Examining the impact of household income on insurance claims can provide insight
 - I converted the data type on the car_model column to text.
 - I also converted the data type on the kids_driving column to whole number.
 - I created a household_income_group column from the household_income column using a nested IF statement to solve the last business question posed.
+- I made sure that the data types for each column were of the correct data types before going to analyze. i.e I crosschecked all the columns in the dataset before my analysis.
 
 4. My Findings 
    Finding 1: Taking the gender demographics into consideration, from the dashboard I deduced that cars used for "Private" reasons where more than those used for "Commercial" reasons, with females being registered more with the presence of kids driving.
