@@ -15,11 +15,13 @@ I help businesses understand their sales, customers and profit with clean and si
 **3. Car Insurance Dashboard**
 
 I analyzed a 37,500 plus dataset for an insurance company regarding their customers and their car insurance details, and I designed a dashboard using Power BI to answer some key business questions that the stakeholders needed answers to. 
-  - I identified the products and category that sells more and generates the highest revenue and vice versa.  
-  - I identified who the best performing Sales Rep for the first quarter was.
-  - I identified the best performing City, in terms of both revenue and COGS.
-  - I identified the peak month(s).
-  - View Project ->
+-	I answered their question on the distribution of car usage based on gender and the presence of kids driving.
+-	The car makes and models that are most frequently involved in insurance claims, and what the average claim amount for each is. 
+-	If there is a correlation between education level and claim frequency or claim amount.
+-	If the car color correlates with claim frequency and claim amount.
+-	What the average claim amount across different coverage zones is. 
+-	If the household income relates to claim frequency and claim amount.
+- View Project ->
     
 **2. Product Sales in Nigerian Cities Dashboard**
 
