@@ -11,7 +11,16 @@ I help businesses understand their sales, customers and profit with clean and si
 - **SQL**: To query databases.
 
   **MY PROJECTS**
+  
+**3. Car Insurance Dashboard**
 
+I analyzed a 37,5000 plus sales dataset for an insurance company , and designed a dashboard using Power BI to find out the performance of the company's sales reps via the products they sold and the revenue they generated through the available sales means/channels that the company makes use of.
+  - I identified the products and category that sells more and generates the highest revenue and vice versa.  
+  - I identified who the best performing Sales Rep for the first quarter was.
+  - I identified the best performing City, in terms of both revenue and COGS.
+  - I identified the peak month(s).
+  - View Project ->
+    
 **2. Product Sales in Nigerian Cities Dashboard**
 
 I analyzed a 2000 plus sales dataset for a company in their first quarter under the year 2025 in review, and designed a dashboard using Power BI to find out the performance of the company's sales reps via the products they sold and the revenue they generated through the available sales means/channels that the company makes use of.
