@@ -21,7 +21,7 @@ I analyzed a 37,500 plus dataset for an insurance company regarding their custom
 -	If the car color correlates with claim frequency and claim amount.
 -	What the average claim amount across different coverage zones is. 
 -	If the household income relates to claim frequency and claim amount.
-- View Project ->
+- View Project -> https://bit.ly/AJAWUIHE_NOEL_CHIEMEZUE_CAR_INSURANCE
     
 **2. Product Sales in Nigerian Cities Dashboard**
 
