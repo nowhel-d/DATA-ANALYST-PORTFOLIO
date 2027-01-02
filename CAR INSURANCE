@@ -5,7 +5,7 @@ Dashboard and Screenshots:
 Dataset: Car Insurance Dataset
 
 1. The Business Problem
-An insurance firm has information regarding their customers with their car insurance details which they need insights on to make informed decisions going forward.
+An insurance company has information regarding their customers alongside their car insurance details which they need insights on to make informed decisions going forward.
 The questions that the management asked goes thus:  
 -	What is the distribution of car usage based on gender and the presence of kids driving?
 This question can help identify patterns in car usage among different demographics, such as whether certain genders or households with kids driving use cars more frequently.
